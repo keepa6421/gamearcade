@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nebula Arcade</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-[#05070a] text-[#e0e6ed] min-h-screen">
+    <div class="max-w-6xl mx-auto px-4 py-8">
+        <header class="flex justify-between items-center mb-12">
+            <h1 class="text-3xl font-black tracking-tighter uppercase italic">
+                NEBULA <span class="neon-text text-[#00d2ff]">ARCADE</span>
+            </h1>
+            <button id="back-to-hub" class="hidden btn-primary text-xs px-6 py-2">RETURN TO HUB</button>
+        </header>
+
+        <main id="app-view">
+            <div id="dashboard" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4"></div>
+            <div id="game-stage" class="hidden animate-scale-in">
+                <div id="game-mount-point"
+                    class="glass-panel p-8 min-h-[500px] flex items-center justify-center relative overflow-hidden">
+                    <div class="absolute inset-0 bg-blue-500/5 pointer-events-none"></div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="mt-24 text-center text-white/20 text-[10px] tracking-[5px] uppercase">
+            Pure Neural Entertainment System
+        </footer>
+    </div>
+
+    <!-- Core App -->
+    <script src="main.js"></script>
+
+    <!-- Game Modules -->
+    <script src="games/sudoku.js"></script>
+    <script src="games/blackjack.js"></script>
+    <script src="games/minesweeper.js"></script>
+    <script src="games/solitaire.js"></script>
+    <script src="games/ttt.js"></script>
+    <script src="games/memory.js"></script>
+    <script src="games/snake.js"></script>
+    <script src="games/2048.js"></script>
+    <script src="games/breakout.js"></script>
+    <script src="games/connect4.js"></script>
+    <script src="games/pong.js"></script>
+    <script src="games/flappy.js"></script>
+    <script src="games/tetris.js"></script>
+    <script src="games/whack.js"></script>
+    <script src="games/simon.js"></script>
+</body>
+
+</html>
